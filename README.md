@@ -1,6 +1,6 @@
 # Bella Maci Website Analytics
 
-A business analytics case study tracking website visits and organic search visibility for Bella Maci.
+A business analytics case study tracking website visits and organic search visibility for the website I created Bella Maci, tracking my SEO skills.
 
 ## Website traffic
 
